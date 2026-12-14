@@ -1,0 +1,6 @@
+{
+  "name": "TraceIP",
+  "description": "See your public IPv4 and IPv6 address immediately with one-click IP, JSON, and summary copy, approximate Earth sphere geolocation, ISP, ASN, and time zone. Dark-only, no ads, no accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
